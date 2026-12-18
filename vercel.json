@@ -4,11 +4,8 @@
   "installCommand": "npm install --legacy-peer-deps",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "functions": {
-    "api/payments/stk-push.ts": { "maxDuration": 30 }
-  },
   "rewrites": [
     { "source": "/health", "destination": "/api/health" },
-    { "source": "/((?!api/|health$).*)", "destination": "/index.html" }
+    { "source": "/((?!api/|health$).*)","destination": "/index.html" }
   ]
 }
